@@ -1,4 +1,4 @@
-## Defining the applications requirements
+## Defining the requirements of the application
 
 The GUI application should...
 
